@@ -145,7 +145,7 @@ public class TicketServiceImpl implements TicketService {
     }
     @Override
     public List<TicketDTO> getOpenRequestTickets() {
-        List<Ticket> tickets = ticketRepository.findByStatusAndJenisDukungan("OPEN", "REQUEST");
+        List<Ticket> tickets = ticketRepository.findByStatusAndJenisDukungan("Open", "Request");
         return ticketMap.toDTOList(tickets); // MapStruct mengubahnya otomatis
     }
 }
