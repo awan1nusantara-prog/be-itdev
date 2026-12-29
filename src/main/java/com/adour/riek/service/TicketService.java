@@ -1,0 +1,25 @@
+package com.adour.riek.service;
+
+import com.adour.riek.dto.TicketDTO;
+import com.adour.riek.dto.TicketStatsDTO;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
+import java.util.List;
+
+/*
+ * @author {Open Class Programming}
+ * Abdur Rahman Wahid - X-Sari
+ * +62 813 8522 9903
+ * Created 09/07/2026 - 17:34
+ */
+public interface TicketService {
+    TicketDTO createTicket(TicketDTO ticketDTO);
+    TicketDTO getTicketById(Long id);
+    Page<TicketDTO> getTicketsByStatus(String status, Pageable pageable);
+    TicketDTO updateTicket(Long id, TicketDTO ticketDTO);
+    void deleteTicket(Long id);
+    TicketDTO closeTicket(Long id);
+    TicketStatsDTO getTicketStats();
+    List<TicketDTO> getOpenRequestTickets();
+}

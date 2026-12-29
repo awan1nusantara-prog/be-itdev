@@ -1,0 +1,43 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:1985/it_dev
+    username: postgres
+    password: Nusantara1226HrGaIt
+    driver-class-name: org.postgresql.Driver
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: riek.info@gmail.com
+    password: xswb lxbx zyks wecv
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+file:
+  upload-dir: ./uploads/profile-pictures
+server:
+  address: 0.0.0.0
+  port: 8081
+application:
+  security:
+    jwt:
+      secret-key: 396F633834416E396D7256586879382F423G4395482G4N6250659387566K4839
+      #secret-key: 586B633834416E396D7436753879382F423F4428482B4C6250655367566B5970
+      expiration: 7200000 #  2 hour in ms
+      #expiration: 1800000 # 30 min in ms
+      cookie-name: jwt-cookie
+      refresh-token:
+        expiration: 1296000000 # 15 days in ms
+        cookie-name: refresh-jwt-cookie
