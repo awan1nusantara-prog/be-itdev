@@ -5,7 +5,7 @@ import com.adour.riek.dto.WilayahDTO;
 import java.util.List;
 
 /*
- * @author {Open Class Programming}
+ * @author {RIEK - Riset Inovasi Ekosistem Komputasi}
  * Abdur Rahman Wahid - X-Sari
  * +62 813 8522 9903
  * Created 27/06/2026 - 9:50
