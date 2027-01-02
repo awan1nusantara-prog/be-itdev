@@ -4,17 +4,13 @@ spring:
     username: postgres
     password: Nusantara1226HrGaIt
     driver-class-name: org.postgresql.Driver
-  mail:
-    host: smtp.gmail.com
-    port: 587
-    username: riek.info@gmail.com
-    password: xswb lxbx zyks wecv
-    properties:
-      mail:
-        smtp:
-          auth: true
-          starttls:
-            enable: true
+brevo:
+  api:
+    url: https://brevo.com
+    password: ${BREVO_SMTP_KEY}
+  sender:
+    name: "IT Support Team"
+    email: "riek.info@gmail.com"
 
   jpa:
     hibernate:
