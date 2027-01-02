@@ -18,10 +18,10 @@ import java.util.Map;
 @Service
 public class EmailServiceConfig {
 
-    @Value("${brevo.api.url}")
+    @Value("${brevo.api.url:https://brevo.com}")
     private String apiUrl;
 
-    @Value("${brevo.api.key}")
+    @Value("${brevo.api.key:}")
     private String apiKey;
 
     @Value("${brevo.sender.name}")
