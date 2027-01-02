@@ -6,7 +6,7 @@ spring:
     driver-class-name: org.postgresql.Driver
 brevo:
   api:
-    url: https://brevo.com
+    url: https://api.brevo.com/v3/smtp/email
     key: ${BREVO_API_KEY:}
   sender:
     name: "IT Support Team"
